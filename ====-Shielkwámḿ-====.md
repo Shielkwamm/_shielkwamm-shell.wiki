@@ -1,4 +1,4 @@
-## *Welcome weary adventurers to ==== Shielkwámḿ ====||*
+*Welcome weary adventurers to ==== Shielkwámḿ ====||*
  
 # one_Z-rk
 △.△ = +◯ \ = /△ = +++☴☴☴?ox
