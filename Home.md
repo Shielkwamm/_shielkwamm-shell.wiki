@@ -1,1 +1,1 @@
-Welcome to the one_Z-rk wiki!
+*Welcome weary adventurers to ==== Shielkwámḿ ====||*
