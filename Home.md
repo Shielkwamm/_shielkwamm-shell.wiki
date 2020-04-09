@@ -13,7 +13,7 @@
  
 Warning: Not all ☴ are +⭘.  However, it is the duty ☴ to work together to get ◯.  Individuals can and will use any means necessary to ⭘--.  Unfortunately, it is not likely that ⭘ will reach △Shielḱwamm△, but it might indeed be possible to ⭘:⭘.
  
-If you cannot play △Shìelkwamm△ anymorehttps://www.youtube.com/watch?v=jcouWKjYtxQ, I understand. ❤JUST LEAVE (((((((🕑))))))) ~|~.
+If you cannot play △Shìelkwamm△ anymore, I understand. ❤JUST LEAVE (((((((🕑))))))) ~|~.
  
 *And remember, 🦕.*
  
