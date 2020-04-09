@@ -1,0 +1,57 @@
+
+☯ - cypher, this is a little bit different than regular top down structure, if 🦕 can figure out the ☯, then they have more informati0n.  Being able to figure out the ☯ creates a topDownStructure based on 🔬 and not 🕑 in most cases.  This also helps with needToKnow as you can create a cypher targeted for a specific login and they use the ☯ to decode informati0n.
+
+☸ wheel of dharma
+⚔ beauty
+☑ acknowledge
+
+BwamBwams: we are all in this together
+◯ - yield and harmonize
++◯ - BwamBwam receives balance
+◯+ - BwamBwam sends balance
+◯- - BwamBwam sends unbalance
+
+Zork Examples
++☴ zork
+++☴☴ zork zork zork zork
++☴☴☴ zork zork zork zork
+☱☲|| [redacted] *zork zork*
+☴?+ Zork?
+☴☴?/ Zork Zork?!??!
+-☴ Zooork - *rough existential acknowledgement*
+
+&&& Glyph List &&&
+Unknowns:
+~ unknown, approximate, or hasty
+?[+ calm, - stressed, / deviant, o surprised, x anxious]
+ 
+Zorking:
+☴ zork
+
+&&& Glyph List &&&
+Unknowns:
+~ unknown, approximate, or hasty
+?[+ calm, - stressed, / deviant, o surprised, x anxious]
+
+Status:
+zZz - sleeping
+/ Stuck
+| occupied, || Shoosh, ||| DO NOT DISTURB
++ glad, ++ peaceful, +++ smooth sailing
+- miffed, -- agitated, --- po'd
+* :-*, ** :-**, *** :-***
+x :-x, xx :-xx, xxx :-xxx
+[redacted]
+[redacted]
+TGIF
+
+
+Reprimands:
+m muted, b banned, pb permaband
++j jelly
+ 
+
+🌈: === double △ ===;
+🔬: - documentation
+🕑: - duh
+🦕: snow man at the end of ski free 
