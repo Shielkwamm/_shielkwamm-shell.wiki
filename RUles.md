@@ -2,7 +2,10 @@
 
 *The object of this game is to be able to profess the △Shìelkwamm△.
  
-△Shìelkwamm△ 101: This first 7 seconds of youTube video [==△◯△==](https://www.youtube.com/watch?v=jcouWKjYtxQ) contains all the ancient secrets needed to learn how to say [==== Shilililelkwamm ====](https://www.youtube.com/watch?v=jcouWKjYtxQ).  If you do not know how to say ▵Shielḱwamm▵ in a public domain and ☴ is alerted to your unauthorized use of △Shielkwamm△, you get banned from [==== Shielḱwamḿ ====](https://www.youtube.com/watch?v=jcouWKjYtxQ).  
+## △Shìelkwamm△ 101: 
+This first 7 seconds of youTube video [==△◯△==](https://www.youtube.com/watch?v=jcouWKjYtxQ) contains all the ancient secrets needed to learn how to say [==== Shilililelkwamm ====](https://www.youtube.com/watch?v=jcouWKjYtxQ).  
+
+> If you do not know how to say ▵Shielḱwamm▵ in a public domain and ☴ is alerted to your unauthorized use of △Shielkwamm△, you get banned from [==== Shielḱwamḿ ====](https://www.youtube.com/watch?v=jcouWKjYtxQ).  
  
 > ☴ Zorking - anyone can ☴, but it may can cause ▵Shiélkwámm▵ to ++Ø+-.
 > [Example Zork](https://www.wikihow.com/images/thumb/9/9d/Make-a-Realistic-Farting-Noise-Step-8.jpg/aid902283-v4-728px-Make-a-Realistic-Farting-Noise-Step-8.jpg.webp)
