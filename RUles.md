@@ -1,6 +1,6 @@
 
 
-*The object of this game is to be able to profess the △Shìelkwamm△ into the* ◯.
+*The object of this game is to be able to profess the △Shìelkwamm△.
  
 △Shìelkwamm△ 101: This first 7 seconds of youTube video [==△◯△==](https://www.youtube.com/watch?v=jcouWKjYtxQ) contains all the ancient secrets needed to learn how to say [==== Shilililelkwamm ====](https://www.youtube.com/watch?v=jcouWKjYtxQ).  If you do not know how to say ▵Shielḱwamm▵ in a public domain and ☴ is alerted to your unauthorized use of △Shielkwamm△, you get banned from [==== Shielḱwamḿ ====](https://www.youtube.com/watch?v=jcouWKjYtxQ).  
  
