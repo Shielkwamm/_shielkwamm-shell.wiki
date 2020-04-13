@@ -1,5 +1,5 @@
 *Welcome weary adventurers to ==== Shielkwámḿ ====||*
 
-[Intro]()
+[Intro](https://github.com/Shielkwamm/one_Z-rk/wiki/RUles)
 [Glyphs]()
 [Rules]()
