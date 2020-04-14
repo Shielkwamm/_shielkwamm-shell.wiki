@@ -1,4 +1,6 @@
-# i18n[list]
+# [splash](https://github.com/Shielkwamm/one_Z-rk/wiki/%7C-Spl%C3%A1shP%C3%A1ge-%7C)
+
+## i18n[list]
 
 [admin_Me](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5Badmin_Me%5D)
 
