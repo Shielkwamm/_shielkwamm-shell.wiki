@@ -32,4 +32,6 @@
 [~Ô~_MX](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5B~o~_MX%5D)
 
 [math_LE](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5Bmath_LE%5D)
+
+[romNom_US](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5BromNom_US%5D)
 </details>
