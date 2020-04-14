@@ -1,1 +1,1 @@
-Test
+[inventory](https://github.com/Shielkwamm/one_Z-rk/wiki/contr0l)
