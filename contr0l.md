@@ -1,10 +1,19 @@
-△△△△ 🔬🕑🔘🦕🎥✔☾🐭Ω △△△△
-🔘 - radio dial, do not [+]Ø[+] 🐭 +/o+☷++☯
-🐭 - the big cheese
-🕑 - can assign tasks
-Ω - Ω
-✔ - 🕑🕑
-🔬 - documentation
-🎥 - documenter
-🦕 - hr/ legal
-△△△△ 🔬🕑🔘🦕🎥✔☾🐭Ω △△△△
+## △△△△ 🔬🕑🔘🦕🎥✔☾🐭Ω △△△△
+
+# 🔘 - radio dial, do not [+]Ø[+] 🐭 +/o+☷++☯
+
+# 🐭 - the big cheese
+
+# 🕑 - can assign tasks
+
+# Ω - Ω
+
+# ✔ - 🕑🕑
+
+# 🔬 - documentation
+
+# 🎥 - documenter
+
+# 🦕 - hr/ legal
+
+## △△△△ 🔬🕑🔘🦕🎥✔☾🐭Ω △△△△
