@@ -13,6 +13,8 @@
 <details>
 <summary>i18n[list]</summary>
 
+[basic](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5Bbasic_US%5D)
+
 [admin_Me](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5Badmin_Me%5D)
 
 [agile_JP](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5Bagile_JP%5D)
