@@ -10,12 +10,6 @@
 In Russia, you don't take vacation, vacation takes you.
 ф Seriousness
 
-△△ --- Islam ----
-🔬 - innovation
-≎ - Sahih
-≏ - Hasan
-⪮ - Daif
-
 △△ ☸ <- Hindu -=-> ☸
 ☸ wheel of dharma
  
