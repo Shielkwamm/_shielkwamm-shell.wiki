@@ -1,14 +1,14 @@
 # Roman numerals; used for secrets
 
 ```
-Ⅹ
-Ⅰ
-Ⅱ
-Ⅲ
-Ⅳ
-Ⅴ
-Ⅵ
-Ⅶ
-Ⅷ
-Ⅸ
+Ⅹ - z[ ]ro
+Ⅰ - Juan
+Ⅱ - when there's two, ___.
+Ⅲ - lockness monster
+Ⅳ - when there's two two, ___.
+Ⅴ - what's the deal with 5?
+Ⅵ - 666
+Ⅶ - lucky number 7?
+Ⅷ - crazy 8s
+Ⅸ - nine spine
 ```
