@@ -1,6 +1,16 @@
 ## [| SpláshPáge |](https://github.com/Shielkwamm/one_Z-rk/wiki/%7C-Spl%C3%A1shP%C3%A1ge-%7C)
 
 <details>
+<summary>pockets</summary>
+
+[inventory](https://github.com/Shielkwamm/one_Z-rk/wiki/contr0l) 
+
+[ledger](https://github.com/Shielkwamm/one_Z-rk/wiki/%23%23%23-Leger)
+
+[loitery](https://github.com/Shielkwamm/one_Z-rk/wiki/%E5%BD%93%E5%BD%93-Loitery-%E5%BD%93%E5%BD%93-===-%F0%9F%90%AD--%E2%BB%8C-====)
+</details>
+
+<details>
 <summary>i18n[list]</summary>
 
 [admin_Me](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5Badmin_Me%5D)
