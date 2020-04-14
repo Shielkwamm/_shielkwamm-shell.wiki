@@ -1,5 +1,13 @@
 i18n[ra_US] Ω
 real_attitude ΩbwambwamΩ
+
+🙌 - praise
+👟 - uniform
+☕ - not uniform
+🔘 - radio dial
+🎉 - party
+👀
+
 # +👟👟 ⭘Ω
  
 🖌: hustle
