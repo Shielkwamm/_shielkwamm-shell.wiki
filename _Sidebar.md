@@ -1,6 +1,7 @@
 ## [| SpláshPáge |](https://github.com/Shielkwamm/one_Z-rk/wiki/%7C-Spl%C3%A1shP%C3%A1ge-%7C)
 
-### i18n[list]
+<details>
+<summary>i18n[list]</summary>
 
 [admin_Me](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5Badmin_Me%5D)
 
@@ -17,3 +18,4 @@
 [ra_US](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5Bra_US%5D)
 
 [~.~_MX](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5B~o~_MX%5D)
+</details>
