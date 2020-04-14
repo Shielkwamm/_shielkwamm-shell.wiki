@@ -1,9 +1,14 @@
 i18n[female_US]
 ✔++_[.]✔[.]_-❤-❤-
  
+△△ ☴☴☴ Chromosome23X ☴☴☴
 ✔ acknowledge
 🖌: arrived at 11:00 PM
- 
+👊 mansplaining
+🍕 chipped nail polish
+☾ sweet dreams 
+
+
 Sometimes, you might be asked to ✔.  If ✔ agrees, then you have to 👀 at you ✔👀.  ⊙⊙ work similarly.
  
 If an anonymous === is presented, those with x✔, can acknowledge who said that
