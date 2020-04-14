@@ -23,11 +23,6 @@ In Russia, you don't take vacation, vacation takes you.
 ᅘ - On the other hand
  
 ☑ - I love the 80s
-
---- Mathletes ----
-μ - mean
-Δ - delta
-Ω - real number
  
 △△ Irish
 There's ∞ to know in this [☴]
