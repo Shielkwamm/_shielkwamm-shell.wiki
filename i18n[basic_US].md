@@ -1,3 +1,5 @@
+# [populated gyphs](https://github.com/Shielkwamm/one_Z-rk/blob/master/packages/shielkwamm/lib/server/i18nsSeed.js)
+
 # ☴ Zorking
 ```
 ☴ zork
