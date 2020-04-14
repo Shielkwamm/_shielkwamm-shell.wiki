@@ -32,14 +32,8 @@ Reach for the sky, with feet on the ground.
 And please call for help, if you start to drown.
 There's ∞ to know in this [☴]
 
-〜o〜 〜.〜 Latin Gritas
-o - scream from your corasón
-
 burners
 ☕ - leave it better than when you came
- 
-latin
-🦄 - no manches || no bebes
  
 pinay
 🍦 - chos - sometimes you get locked into -💋🌍 things and 🍦---△.
