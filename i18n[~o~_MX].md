@@ -1,16 +1,23 @@
 i18n[~o~_MX]
+
+```
+〜o〜 〜.〜 Latin Gritas
+o - scream from your corasón
+
+🦄 - no manches || no bebes
  
 👶: who has baby?
 🎩: hat tip, ✔↓🔬 hats
- 
+```
+
 ☴: *subtle*^_^✔^^
  
  ~ń~ ---> 👶
 ~.~ <---- 👶 ; ++🔬
 ~.~++👶
  
-facial hair: ~, =, -, {, [
-gritas embouchure: ▵ÖöÓóÒòÔôḱ▵
+### facial hair: ~, =, -, {, [
+### gritas embouchure: ▵ÖöÓóÒòÔôḱ▵
  
 ~o~: ^_^✔^^
  
