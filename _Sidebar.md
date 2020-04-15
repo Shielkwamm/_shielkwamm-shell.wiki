@@ -11,6 +11,12 @@
 </details>
 
 <details>
+<summary>Data</summary>
+[i18ns](https://github.com/Shielkwamm/one_Z-rk/blob/master/packages/shielkwamm/lib/server/i18nsSeed.js)
+</details>
+[handles](https://github.com/Shielkwamm/one_Z-rk/blob/master/packages/shielkwamm/lib/server/i18nsSeed.js)
+</details>
+<details>
 <summary>i18n[list]</summary>
 
 [basic](https://github.com/Shielkwamm/one_Z-rk/wiki/i18n%5Bbasic_US%5D)
