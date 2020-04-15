@@ -1,5 +1,7 @@
 ## △△△△ 🔬🕑🔘🦕🎥✔☾🐭Ω △△△△
 
+# ☯ - balancer
+
 # 🔘 - radio dial, do not [+]Ø[+] 🐭 +/o+☷++☯
 
 # 🐭 - the big cheese
