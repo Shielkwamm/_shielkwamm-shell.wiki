@@ -1,39 +1,42 @@
-△△ ⻌ China
+### △△ ⻌ China
 ⻌ work towards the community
+
 当 present
-🐭 evergrimmacing overlords
+
+🐭 ever-grimmacing overlords
  
-△△ 了 Japan
+### △△ 了 Japan
 了 present
  
-△△ ффф Russia ффф
-In Russia, you don't take vacation, vacation takes you.
+### △△ ффф Russia ффф
+*In Russia, you don't take vacation, vacation takes you.*
+
 ф Seriousness
 
-△△ ☸ <- Hindu -=-> ☸
+### △△ ☸ <- Hindu -=-> ☸
 ☸ wheel of dharma
  
-△△ ⚔ Auckland
+### △△ ⚔ Auckland
 ⚔ beauty
  
---- N Korea ----
+### --- N Korea ----
 ☯ light and dark
  
---- S Korea ---
-ᅘ - On the other hand
- 
+### --- S Korea ---
+ᅘ - On the other hand 
+
 ☑ - I love the 80s
  
-△△ Irish
-There's ∞ to know in this [☴]
-Be tidily aight, to do doodaly doot
-Beat the path, before it beats you.
-Reach for the sky, with feet on the ground.
-And please call for help, if you start to drown.
-There's ∞ to know in this [☴]
+### △△ Limerick
+> There's ∞ to know in this `[☴]`
+> Be tidily aight, to do doodaly doot
+> Beat the path, before it beats you.
+> Reach for the sky, with feet on the ground.
+> And please call for help, if you start to drown.
+> There's ∞ to know in this `[☴]`
 
-burners
+### burners
 ☕ - leave it better than when you came
  
-pinay
+### pinay
 🍦 - chos - sometimes you get locked into `-💋🌍` things and `🍦---△`.
