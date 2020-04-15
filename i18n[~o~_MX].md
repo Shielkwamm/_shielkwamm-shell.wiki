@@ -12,7 +12,9 @@ i18n[~o~_MX]
 `☴`: `*subtle*` `^_^✔^^`
  
 `~ń~ ---> 👶`
+
 `~.~ <---- 👶 ; ++🔬`
+
 `~.~++👶`
  
 ## Facial Hair 
@@ -25,6 +27,9 @@ i18n[~o~_MX]
  
 > 🎩 Admin: `~ö~ /↓(^^✔^^)/↑`
 > Server: === Attn, server is out of sheilkwams. `{{- 🦠 -}} ===`, `~了~`
+
 > (( 🔬 )): `?o☴++?`
+
 > zZz ⊙🔬⊙: *sensai goes back to sleep*
+
 > Admin: `🔘 -> ++/ox☱ [🕑△△△△]`
