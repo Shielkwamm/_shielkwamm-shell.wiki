@@ -8,7 +8,7 @@ This first 7 seconds of youTube video [==△◯△==](https://www.youtube.com/wa
 > If you do not know how to say ▵Shielḱwamm▵ in a public domain and ☴ is alerted to your unauthorized use of △Shielkwamm△, you get banned from [==== Shielḱwamḿ ====](https://www.youtube.com/watch?v=jcouWKjYtxQ).  
  
 ## ☴ Zorking
-Anyone can ☴, but it may can cause ▵Shiélkwámm▵ to ++Ø+-.
+Anyone can ☴, but it may can cause `▵Shiélkwámm▵` to `++Ø+-`.
 > [Example Zork](https://www.wikihow.com/images/thumb/9/9d/Make-a-Realistic-Farting-Noise-Step-8.jpg/aid902283-v4-728px-Make-a-Realistic-Farting-Noise-Step-8.jpg.webp)
  
 ## ◯ ▵BwamBwam▵ or ⭘ BwamBwam
@@ -24,7 +24,7 @@ Will appear when you least expect it and ☴: ⭘ might look a little bit differ
 Warning: Not all ☴ are +⭘.  However, it is the duty ☴ to work together to get ◯.  Individuals can and will use any means necessary to ⭘--.  Unfortunately, it is not likely that ⭘ will reach △Shielḱwamm△, but it might indeed be possible to ⭘:⭘.
  ```
 
-#### If you cannot play △Shìelkwamm△ anymore, I understand. ❤JUST LEAVE (((((((🕑))))))) ~|~.
+#### If you cannot play △Shìelkwamm△ anymore, I understand. `❤JUST LEAVE` `(((((((🕑)))))))` `~|~`.
  
 ##### *And remember, 🦕.*
  
