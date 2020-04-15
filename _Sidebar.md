@@ -14,15 +14,14 @@
 <summary>Data</summary>
 
 [i18ns](https://github.com/Shielkwamm/one_Z-rk/blob/master/packages/shielkwamm/lib/server/i18nsSeed.js)
-</details>
+
 
 [handles](https://github.com/Shielkwamm/one_Z-rk/blob/master/packages/shielkwamm/lib/server/handlesSeed.js)
 
 [rooms](https://github.com/Shielkwamm/one_Z-rk/blob/master/packages/shielkwamm/lib/server/roomsSeed.js)
 
 [parties](https://github.com/Shielkwamm/one_Z-rk/blob/master/packages/shielkwamm/lib/server/partiesSeed.js)
-
-[
+</details>
 
 <details>
 <summary>i18n[list]</summary>
