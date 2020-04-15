@@ -1,17 +1,22 @@
 
 # △
-9:52 PM: MrPeanut trades 1 whole forehead kiss for a △
+```
+9:52 PM: MrPeanut trades `1 whole forehead kiss` for a △
+```
 
 ## 🕑👀〠
-> SandStorm .00000079999999 〠
-
-> SandStorm 2 🕑
+```
+ SandStorm .00000079999999 〠
+ SandStorm 2 🕑
+```
  
 ### PingPing - 〠 Goodwill
  
 ### PomPom - 🕑 Goodwill
-> ⻌ e 200
- 
+```
+ ⻌ e 200
+``` 
+
 ## 👀 GoogleyEyes
 ```
 6:66 PM: [~] - 7 GoogleyEyes secured from --☷HobbyLobby
