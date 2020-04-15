@@ -1,5 +1,6 @@
 i18n[ra_US] Ω
-real_attitude ΩbwambwamΩ
+
+## real_attitude ΩbwambwamΩ
 
 🙌 - praise
 
@@ -27,6 +28,7 @@ real_attitude ΩbwambwamΩ
  
 🔘 Radio Dial
  
+## Moves
 `🍦 fierce 🍦` think about what `++👐` want this to be and look through utf8 icons and pick your icon! https://www.utf8icons.com/  `~o~, ~Ó~ +🔬🔬🔬`
  
 👊 shout
