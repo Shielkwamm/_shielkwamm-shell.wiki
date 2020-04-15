@@ -1,9 +1,8 @@
 # [populated gyphs](https://github.com/Shielkwamm/one_Z-rk/blob/master/packages/shielkwamm/lib/server/i18nsSeed.js)
 
-# ☴ Zorking
+## ☴ Zorking: +[-]☴☴/o+
 ```
 ☴ zork
-
 +☴ zork
 ++☴☴ zork zork zork zork
 +☴☴☴ zork zork zork zork
@@ -47,16 +46,21 @@ TGIF
 m muted, b banned, pb permaband
 +j jelly
 ```
- 
 
+### === acktwelley ===
+```
 🌈: === double △ ===;
 🔬: - documentation
 🕑: - duh
 🦕: snow man at the end of ski free 
+```
 
+## ☯ - cypher
+This is a little bit different than regular top down structure, if 🦕 can figure out the ☯, then they have more informati0n.  Being able to figure out the ☯ creates a *topDownStructure* based on 🔬 and not 🕑 in most cases.  This also helps with *needToKnow* as you can create a cypher targeted for a specific login and they use the ☯ to decode informati0n.
 
-☯ - cypher, this is a little bit different than regular top down structure, if 🦕 can figure out the ☯, then they have more informati0n.  Being able to figure out the ☯ creates a topDownStructure based on 🔬 and not 🕑 in most cases.  This also helps with needToKnow as you can create a cypher targeted for a specific login and they use the ☯ to decode informati0n.
-
+### MISC
+```
 ☸ wheel of dharma
 ⚔ beauty
 ☑ acknowledge
+```
