@@ -1,14 +1,14 @@
-☴↑[i18n]⻌△
-[i18n] ++当: Bagua
+# ☴↑[i18n]⻌△
+
+*`[i18n] ++当:` Bagua*
  
-☴ - wind
-☷ - Earth
-☱ - Lake
-☲ - flame
-☶ - mountain
-☰ - heaven
-☳ - thunder
-☵ - water
+### ☴ - wind
+### ☷ - Earth
+### ☱ - Lake
+### ☲ - flame
+### ☶ - mountain
+### ☰ - heaven
+### ☳ - thunder
+### ☵ - water
  
-⻌: ++⻌
-⻌: ++✔
+*⻌: `++⻌;++✔`*
