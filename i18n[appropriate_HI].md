@@ -36,4 +36,4 @@ burners
 ☕ - leave it better than when you came
  
 pinay
-🍦 - chos - sometimes you get locked into -💋🌍 things and 🍦---△.
+🍦 - chos - sometimes you get locked into `-💋🌍` things and `🍦---△`.
