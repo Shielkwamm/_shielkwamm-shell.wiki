@@ -1,4 +1,5 @@
-## [| SpláshPáge |](%7C-Spl%C3%A1shP%C3%A1ge-%7C)
+### [| SpláshPáge |](%7C-Spl%C3%A1shP%C3%A1ge-%7C)
+### [| Spell out |](Spell-Out)
 
 <details>
 <summary>i18n[list]</summary>
