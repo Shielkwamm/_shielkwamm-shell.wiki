@@ -1,8 +1,9 @@
 ## [| SpláshPáge |](%7C-Spl%C3%A1shP%C3%A1ge-%7C)
 
 <summary>i18n[list]</summary>
+<details>
 
-[basic](i18n/i18n%5Bbasic_US%5D)
+[basic](./i18n/i18n%5Bbasic_US%5D)
 
 [admin_Me](i18n/i18n%5Badmin_Me%5D)
 
