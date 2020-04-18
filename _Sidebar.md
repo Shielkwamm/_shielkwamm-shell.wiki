@@ -60,3 +60,22 @@
 
 [parties](https://github.com/Shielkwamm/one_Z-rk/blob/master/packages/shielkwamm/lib/server/partiesSeed.js)
 </details>
+
+<details>
+<summary>Game definitions</summary>
+
+[i18n game](i18n-regex-game)
+</details>
+
+<details>
+<summary>The Work</summary>
+
+[learning](===-%E1%B8%B0earn%C3%AFng-===)
+
+[design](https://github.com/Shielkwamm/one_Z-rk/projects/3)
+
+[game list](https://github.com/Shielkwamm/one_Z-rk/projects/5)
+
+[wikiWiki](https://github.com/Shielkwamm/one_Z-rk/projects/4)
+
+</details>
