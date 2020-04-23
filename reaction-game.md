@@ -10,7 +10,7 @@ Everyone's rating system is a little bit different, here are some examples of ra
 },
 {
   name: "_sh_",
-  ratings: get_sh_Count
+  ratings: get_sh_Count()
 },
 {
   name: "Melanin",
