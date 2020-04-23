@@ -66,6 +66,8 @@
 <summary>Game definitions</summary>
 
 [i18n game](i18n-regex-game)
+
+[Reaction](reaction-game)
 </details>
 
 <details>
