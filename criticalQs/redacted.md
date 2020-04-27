@@ -1,6 +1,6 @@
-⚔ Do not bring other people into a war, unless they are prepared to be a casualty  ⚔
+## ⚔: Be offensive, but don't be too offensive ⚔
 
- ⚔: Be offensive, but don't be too offensive ⚔
+```
 ✡[+]⚔: We want to see your offensive capabilities, a lot of us are defense contractors as you know, so take us through a war game, and keep your promises.  ⚔: Be offensive, but don't be too offensive ⚔
 Neobii: /_[+]☴[⚔]+, This is a mission of prosperity, but I will oblige,
 ☴: -_☴-/x, @Neobii, no don't do it
@@ -37,4 +37,6 @@ Neobii: ☴, no, most of the time in ⚔, there is [/+]Δ to be had.
 ☴: ☴☴
 ☴: wishes to stop  ⚔: Be offensive, but don't be too offensive ⚔
 Neobii: ⚔*Obliged*⚔
-⚔: Be offensive, but don't be too offensive ⚔
+```
+
+## ⚔ Do not bring other people into a war, unless they are prepared to be a casualty  ⚔
