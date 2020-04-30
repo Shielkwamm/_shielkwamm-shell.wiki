@@ -1,6 +1,6 @@
 
 
-*To win the game, one must profess the △Shìelkwamm△ without offending anyone.*
+*To win the game, one must profess the △Shìelkwamm△.*
  
 ## △Shìelkwamm△ 101: 
 This youTube video [==△◯△==](https://www.youtube.com/embed/jcouWKjYtxQ?end=7) contains all the ancient secrets needed to learn how to say [==== Shilililelkwamm ====](https://www.youtube.com/embed/jcouWKjYtxQ?start=2&end=7).  
