@@ -38,6 +38,12 @@
 [Reading Time](%233-Reading-Time_%5B-%E2%96%B3%5D)
 
 [The Law](%234-The-law)
+
+[Decorating your _sh_](decorating)
+
+[money mood](moneyMood)
+
+[lawlz](moneyOrLaws)
 </details>
 <details>
 <summary>pockets</summary>
