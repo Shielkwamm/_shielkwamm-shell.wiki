@@ -18,8 +18,8 @@
 ``` 
 
 ## 👀 GoogleyEyes
-```
 ☶1050👀[-]📛 important!
+---
 ```
 6:66 PM: [~] - 7 GoogleyEyes secured from --☷HobbyLobby
 5:20 PM: --❤ -> +++👀 ↑Sandtorm; [-]/o☴
