@@ -36,5 +36,4 @@ Neobii: ☴, no, most of the time in ⚔, there is [/+]Δ to be had.
 ☴: wishes to stop  ⚔: Be offensive, but don't be too offensive ⚔
 Neobii: ⚔*Obliged*⚔
 ```
-[hab1b145](https://github.com/Shielkwamm/fishyFishy/projects/2#card-38365541)
 ## ⚔ Do not bring other people into a war, unless they are prepared to be a casualty  ⚔
