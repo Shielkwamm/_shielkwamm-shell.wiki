@@ -6,11 +6,6 @@
 > *Creativity is contagious and rewarded.*
 ## [_top_sh_](https://github.com/Shielkwamm/one_Z-rk/wiki/====-Shielkw%C3%A1m%E1%B8%BF-====)
 
-> △4
-> *To understand where you are going, one must understand what happened before.*
-### [classic_△2](https://pastebin.com/u/ZorkGame)
-### [classic_△1](https://pastebin.com/u/neobii)
-
 ## [spelling bee](https://github.com/Shielkwamm/one_Z-rk/wiki/Spell-Out)
 > △2
 > *In order to △, you must know how to speak △.*
