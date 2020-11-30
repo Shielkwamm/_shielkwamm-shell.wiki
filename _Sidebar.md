@@ -22,9 +22,6 @@
 
 [inventory](contr0l) 
 
-[ledger](%23%23%23-Leger)
-
-[loitery](%E5%BD%93%E5%BD%93-Loitery-%E5%BD%93%E5%BD%93-===-%F0%9F%90%AD--%E2%BB%8C-====)
 </details>
 
 <details>
