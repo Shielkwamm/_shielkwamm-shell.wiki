@@ -17,13 +17,7 @@
 
 [lawlz](moneyOrLaws)
 </details>
-<details>
-<summary>pockets</summary>
-
-[inventory](contr0l) 
-
-</details>
-
+[Control Items](contr0l)
 <details>
 <summary>Current Data</summary>
 
